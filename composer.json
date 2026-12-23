@@ -1,0 +1,12 @@
+{
+    "name": "maomaope/ngc-spl",
+    "description": "NGC's SPL",
+    "type": "library",
+    "autoload": {
+        "exclude-from-classmap": ["./src/stubs"],
+        "classmap": ["./src"]
+    },
+    "require": {
+        "php": "^8.0"
+    }
+}
